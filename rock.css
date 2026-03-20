@@ -1,0 +1,73 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    text-align: center;     
+}
+
+h1{
+background-color:#081b31 ;
+height:7rem;
+
+color:white;
+line-height: 7rem;
+ 
+}
+.choice{
+    margin-top: 7rem;
+   
+    height: 250px;     
+    width: 250px;
+   border:none;
+    border-radius: 50%;
+   background-color:white;
+}
+img{
+    
+    height: 225px;
+    width: 225px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+ .game{
+   
+   display: flex;
+  flex-direction: row; /* makes items vertical */
+  gap: 3rem; 
+
+ }
+.choice:hover{
+    cursor: pointer;
+    background-color: #081b31;
+}
+ #rock{
+    margin-left: 34rem;
+ }
+
+    .score-board{
+        margin-top:4rem;
+        margin-left:49rem;
+        display:flex;
+        flex-direction: row;
+        gap: 10rem;
+        
+    }
+    .score{
+
+        font-size: 45px;
+        
+        
+    }
+   
+   
+    #resultmessage{
+        
+       
+        margin-top: 5rem;
+        background-color: #081b31; 
+        border-radius: 1rem;
+        padding: 1rem;
+        font-size:25px;
+        color: white;
+        display:inline-block;
+    }
